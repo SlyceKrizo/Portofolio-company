@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Company Portfolio (Bootstrap Only)</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="bg-light">
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MyCompany</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      class="text-center text-white bg-primary py-5"
+      style="margin-top: 56px"
+    >
+      <div class="container py-5" data-aos="fade-up">
+        <h1 class="display-4 fw-bold">Innovating Your Future</h1>
+        <p class="lead mb-4">
+          We deliver world-class solutions for your business growth
+        </p>
+        <a href="#contact" class="btn btn-light btn-lg rounded-pill px-4"
+          >Get Started</a
+        >
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5">
+      <div class="container" data-aos="fade-right">
+        <div class="row align-items-center">
+          <div class="col-md-6 mb-4 mb-md-0">
+            <img src="./download.jpg" class="img-fluid rounded" alt="About" />
+          </div>
+          <div class="col-md-6">
+            <h2 class="fw-bold">About Us</h2>
+            <p>
+              We are a leading technology company that combines innovation,
+              creativity, and expertise to deliver outstanding solutions. Our
+              mission is to empower businesses with the tools they need to
+              succeed in the modern digital landscape.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 bg-white">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5" data-aos="zoom-in">Our Services</h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="bg-light p-4 rounded shadow-sm">
+              <div class="fs-1 mb-3">💼</div>
+              <h4 class="fw-semibold">Business Consulting</h4>
+              <p>
+                Expert strategies to elevate your business to the next level.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-light p-4 rounded shadow-sm">
+              <div class="fs-1 mb-3">💻</div>
+              <h4 class="fw-semibold">Web Development</h4>
+              <p>Modern, responsive websites that engage your audience.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-light p-4 rounded shadow-sm">
+              <div class="fs-1 mb-3">📊</div>
+              <h4 class="fw-semibold">Digital Marketing</h4>
+              <p>Boost your reach with targeted and effective campaigns.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5" data-aos="fade-up">Our Portfolio</h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="zoom-in">
+            <img
+              src="./download (2).jpg"
+              class="img-fluid rounded"
+              alt="Project"
+            />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <img
+              src="./download (1).jpg"
+              class="img-fluid rounded"
+              alt="Project"
+            />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <img
+              src="./download (3).jpg"
+              class="img-fluid rounded"
+              alt="Project"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Contact Us</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6" data-aos="fade-up">
+            <form>
+              <div class="mb-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Your Name"
+                />
+              </div>
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your Email"
+                />
+              </div>
+              <div class="mb-3">
+                <textarea
+                  class="form-control"
+                  rows="5"
+                  placeholder="Your Message"
+                ></textarea>
+              </div>
+              <button class="btn btn-primary w-100 rounded-pill py-2">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-white bg-dark py-3">
+      <p class="mb-0">© 2025 MyCompany. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+    </script>
+  </body>
+</html>
